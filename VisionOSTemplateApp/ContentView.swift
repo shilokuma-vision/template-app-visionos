@@ -18,6 +18,10 @@ struct ContentView: View {
             Text("Hello, world!")
 
             ToggleImmersiveSpaceButton()
+
+            // 著作権表示。設定やライセンスの画面を作ったら、そちらへ移す（消さない。README の「アプリ内の著作権表示」）
+            CopyrightNoticeView()
+                .padding(.top, 32)
         }
         .padding()
     }
